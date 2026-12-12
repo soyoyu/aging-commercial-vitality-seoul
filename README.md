@@ -153,7 +153,7 @@ For detailed theoretical backgrounds, variable definitions, and model equations 
 
 An interactive web-based visual analytics explorer is provided to inspect the local spatial heterogeneity and time-series trajectories of the Geographical and Temporal Weighted Regression (GTWR) estimates across Seoul's 425 administrative dongs (2019Q4–2025Q4):
 
-* **Live Web Application**: [Seoul Aging & Commercial Vitality GTWR Explorer](https://slowpacer9504.github.io/aging-commercial-vitality-seoul/)
+* **Live Web Application**: [Seoul Aging & Commercial Vitality GTWR Explorer](https://soyoyu.github.io/aging-commercial-vitality-seoul/)
 * **Source & Standalone Setup**: Detailed instructions for local execution and standalone deployment are documented in [05_Web/README.md](05_Web/README.md).
 
 ### 5.1 Key Analytical Features

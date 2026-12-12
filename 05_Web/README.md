@@ -2,7 +2,7 @@
 
 This module provides an interactive visual analytics platform and static web explorer designed to investigate localized Geographically and Temporally Weighted Regression (GTWR) estimates across Seoul's 425 administrative dongs over 25 consecutive quarters (2019Q4–2025Q4).
 
-* **Live Deployment (GitHub Pages):** <https://slowpacer9504.github.io/aging-commercial-vitality-seoul/>
+* **Live Deployment (GitHub Pages):** <https://soyoyu.github.io/aging-commercial-vitality-seoul/>
 * **Parent Project:** Master's Thesis — *The Impact of Population Aging on Neighborhood Commercial Vitality: Spatiotemporal Analysis Using Urban Big Data from Seoul*
 
 ---
